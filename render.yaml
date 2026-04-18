@@ -1,0 +1,14 @@
+services:
+  - type: worker
+    name: student-check-bot
+    runtime: python
+    buildCommand: pip install -r requirements.txt
+    startCommand: python student_check_bot.py
+    plan: starter
+    envVars:
+      - key: OPENAI_MODEL
+        value: gpt-5.4-mini
+      - key: CHECK_CONFIDENCE_THRESHOLD
+        value: "0.78"
+      - key: DISCORD_HISTORY_LIMIT
+        value: "80"
