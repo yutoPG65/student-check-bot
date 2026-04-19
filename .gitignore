@@ -2,6 +2,9 @@ __pycache__/
 *.pyc
 .DS_Store
 .env
+.env.launchd
 .venv/
 venv/
 student_check_bot.db
+student_check_bot.launchd.env
+*.log
